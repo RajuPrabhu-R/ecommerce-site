@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#36373B"/>
+      <stop offset="100%" stop-color="#191A1D"/>
+    </linearGradient>
+    <linearGradient id="alu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DEDAD2"/>
+      <stop offset="50%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#B9B4AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="640" rx="145" ry="20" fill="url(#shadow)"/>
+  <!-- Headband arch -->
+  <path d="M168 380 C168 180, 432 180, 432 380" fill="none" stroke="#242528" stroke-width="34" stroke-linecap="round"/>
+  <path d="M180 350 C180 198, 420 198, 420 350" fill="none" stroke="#8C6D4E" stroke-width="14" stroke-linecap="round"/>
+  <!-- Aluminum arms -->
+  <rect x="150" y="340" width="16" height="90" rx="8" fill="url(#alu)"/>
+  <rect x="434" y="340" width="16" height="90" rx="8" fill="url(#alu)"/>
+  <!-- Ear cushions -->
+  <rect x="180" y="405" width="44" height="175" rx="22" fill="#2A2B2E"/>
+  <rect x="376" y="405" width="44" height="175" rx="22" fill="#2A2B2E"/>
+  <!-- Outer earcups -->
+  <rect x="122" y="395" width="76" height="195" rx="38" fill="url(#cup)"/>
+  <rect x="402" y="395" width="76" height="195" rx="38" fill="url(#cup)"/>
+  <!-- Brushed aluminum disc accent -->
+  <circle cx="152" cy="492" r="24" fill="url(#alu)"/>
+  <circle cx="448" cy="492" r="24" fill="url(#alu)"/>
+</svg>

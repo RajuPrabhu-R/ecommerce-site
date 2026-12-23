@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7B88E"/>
+      <stop offset="100%" stop-color="#B18A5B"/>
+    </linearGradient>
+    <linearGradient id="boucle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="65%" stop-color="#EFECE4"/>
+      <stop offset="100%" stop-color="#DDD8CD"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="305" cy="635" rx="190" ry="26" fill="url(#shadow)"/>
+  <!-- Back oak legs -->
+  <path d="M185 470 L165 620 L185 620 L205 470 Z" fill="#9E794E"/>
+  <path d="M415 470 L435 620 L415 620 L395 470 Z" fill="#9E794E"/>
+  <!-- Curved oak backrest rail -->
+  <path d="M145 305 C145 250, 455 250, 455 305 L442 350 C432 308, 168 308, 158 350 Z" fill="url(#oak)"/>
+  <!-- Boucle backrest cushion -->
+  <path d="M168 295 C168 260, 432 260, 432 295 L425 405 C425 430, 175 430, 175 405 Z" fill="url(#boucle)" stroke="#E2DDD3" stroke-width="2"/>
+  <!-- Seat frame -->
+  <rect x="150" y="458" width="300" height="22" rx="8" fill="url(#oak)"/>
+  <!-- Boucle seat cushion -->
+  <path d="M148 415 C148 395, 452 395, 452 415 L458 455 C458 470, 142 470, 142 455 Z" fill="url(#boucle)" stroke="#E2DDD3" stroke-width="2"/>
+  <!-- Armrests -->
+  <path d="M142 340 C130 340, 128 455, 148 465 L168 465 L164 345 Z" fill="url(#oak)"/>
+  <path d="M458 340 C470 340, 472 455, 452 465 L432 465 L436 345 Z" fill="url(#oak)"/>
+  <!-- Front oak legs -->
+  <path d="M160 475 L145 632 L169 632 L185 475 Z" fill="url(#oak)"/>
+  <path d="M440 475 L455 632 L431 632 L415 475 Z" fill="url(#oak)"/>
+</svg>

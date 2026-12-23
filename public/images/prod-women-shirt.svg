@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="poplin" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#ECEAE5"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Oversized Women Poplin Shirt -->
+  <path d="M180 235 L95 495 L155 510 L212 315 Z" fill="#EAE7E0" stroke="#DDD8CE" stroke-width="1.5"/>
+  <path d="M420 235 L505 495 L445 510 L388 315 Z" fill="#EAE7E0" stroke="#DDD8CE" stroke-width="1.5"/>
+  <path d="M195 225 L405 225 L425 605 C360 625, 240 625, 175 605 Z" fill="url(#poplin)" stroke="#DDD8CE" stroke-width="2"/>
+  <!-- Crisp collar -->
+  <path d="M250 220 L300 265 L235 280 Z" fill="#FFFFFF" stroke="#D5D0C6" stroke-width="1.5"/>
+  <path d="M350 220 L300 265 L365 280 Z" fill="#FFFFFF" stroke="#D5D0C6" stroke-width="1.5"/>
+  <!-- Placket & mother-of-pearl buttons -->
+  <line x1="300" y1="265" x2="300" y2="612" stroke="#DCD7CD" stroke-width="2"/>
+  <circle cx="300" cy="300" r="4.5" fill="#E3DDD0" stroke="#BDB6A8"/>
+  <circle cx="300" cy="355" r="4.5" fill="#E3DDD0" stroke="#BDB6A8"/>
+  <circle cx="300" cy="410" r="4.5" fill="#E3DDD0" stroke="#BDB6A8"/>
+  <circle cx="300" cy="465" r="4.5" fill="#E3DDD0" stroke="#BDB6A8"/>
+  <circle cx="300" cy="520" r="4.5" fill="#E3DDD0" stroke="#BDB6A8"/>
+  <!-- Chest pocket -->
+  <path d="M332 325 L386 325 L386 382 C386 390, 332 390, 332 382 Z" fill="#F8F7F4" stroke="#DCD7CD" stroke-width="1.5"/>
+</svg>

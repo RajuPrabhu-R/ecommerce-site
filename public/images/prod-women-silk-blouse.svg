@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#D7C3AE"/><stop offset="50%" stop-color="#C7AE94"/><stop offset="100%" stop-color="#B09579"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Silk Utility Shirt -->
+  <path d="M185 235 L105 490 L160 505 L215 315 Z" fill="#B99F85"/>
+  <path d="M415 235 L495 490 L440 505 L385 315 Z" fill="#B99F85"/>
+  <path d="M200 225 L400 225 L414 590 L186 590 Z" fill="url(#silk)"/>
+  <path d="M252 222 L300 278 L238 286 Z" fill="#DFCEBC"/>
+  <path d="M348 222 L300 278 L362 286 Z" fill="#DFCEBC"/>
+  <line x1="300" y1="278" x2="300" y2="590" stroke="#9B7F62" stroke-width="2"/>
+  <rect x="220" y="325" width="56" height="62" rx="4" fill="#C4AA8E" stroke="#9B7F62" stroke-width="1.5"/>
+  <rect x="324" y="325" width="56" height="62" rx="4" fill="#C4AA8E" stroke="#9B7F62" stroke-width="1.5"/>
+</svg>

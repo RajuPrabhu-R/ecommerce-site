@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="blk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27282B"/><stop offset="100%" stop-color="#17181A"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Men Heavyweight 280gsm Architectural Tee -->
+  <path d="M172 245 L88 380 L156 420 L205 335 Z" fill="#1F2023"/>
+  <path d="M428 245 L512 380 L444 420 L395 335 Z" fill="#1F2023"/>
+  <path d="M188 235 L412 235 L420 595 L180 595 Z" fill="url(#blk)"/>
+  <path d="M244 235 C256 276, 344 276, 356 235 Z" fill="#F5F4F0"/>
+  <path d="M238 235 C254 286, 346 286, 362 235" fill="none" stroke="#36383C" stroke-width="11"/>
+</svg>

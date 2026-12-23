@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="knit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFD7CA"/>
+      <stop offset="100%" stop-color="#C8BDAC"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Heavyweight merino turtleneck silhouette -->
+  <!-- Sleeves -->
+  <path d="M175 260 L92 500 L150 520 L205 340 Z" fill="#C4B9A7"/>
+  <path d="M425 260 L508 500 L450 520 L395 340 Z" fill="#C4B9A7"/>
+  <!-- Torso -->
+  <path d="M195 250 L405 250 L422 575 L178 575 Z" fill="url(#knit)"/>
+  <!-- Folded turtleneck collar -->
+  <rect x="242" y="185" width="116" height="72" rx="14" fill="#CEC3B2" stroke="#B6A995" stroke-width="2"/>
+  <!-- Ribbed hem & cuffs -->
+  <rect x="178" y="545" width="244" height="32" fill="#BDB19E"/>
+  <rect x="92" y="494" width="60" height="24" rx="4" transform="rotate(18 120 506)" fill="#B6A995"/>
+  <rect x="448" y="494" width="60" height="24" rx="4" transform="rotate(-18 478 506)" fill="#B6A995"/>
+  <!-- Subtle knit rib lines -->
+  <line x1="230" y1="265" x2="225" y2="540" stroke="#B6A995" stroke-width="1.5" opacity="0.45"/>
+  <line x1="265" y1="265" x2="263" y2="540" stroke="#B6A995" stroke-width="1.5" opacity="0.45"/>
+  <line x1="300" y1="265" x2="300" y2="540" stroke="#B6A995" stroke-width="1.5" opacity="0.45"/>
+  <line x1="335" y1="265" x2="337" y2="540" stroke="#B6A995" stroke-width="1.5" opacity="0.45"/>
+  <line x1="370" y1="265" x2="375" y2="540" stroke="#B6A995" stroke-width="1.5" opacity="0.45"/>
+</svg>

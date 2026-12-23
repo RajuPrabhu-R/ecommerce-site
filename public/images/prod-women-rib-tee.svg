@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="espresso" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4A3831"/><stop offset="100%" stop-color="#332520"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Women Ribbed Slim Tee -->
+  <path d="M195 250 L125 350 L178 380 L215 320 Z" fill="#3B2C26"/>
+  <path d="M405 250 L475 350 L422 380 L385 320 Z" fill="#3B2C26"/>
+  <path d="M210 240 L390 240 C384 350, 384 440, 396 548 L204 548 C216 440, 216 350, 210 240 Z" fill="url(#espresso)"/>
+  <path d="M250 240 C262 282, 338 282, 350 240 Z" fill="#F5F4F0"/>
+  <line x1="250" y1="275" x2="245" y2="545" stroke="#5B463D" stroke-width="1.5" opacity="0.5"/>
+  <line x1="300" y1="280" x2="300" y2="545" stroke="#5B463D" stroke-width="1.5" opacity="0.5"/>
+  <line x1="350" y1="275" x2="355" y2="545" stroke="#5B463D" stroke-width="1.5" opacity="0.5"/>
+</svg>

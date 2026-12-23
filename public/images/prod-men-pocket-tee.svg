@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8B9687"/><stop offset="100%" stop-color="#6E786A"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Men Garment-Dyed Pocket Tee -->
+  <path d="M174 245 L92 375 L158 415 L205 335 Z" fill="#778273"/>
+  <path d="M426 245 L508 375 L442 415 L395 335 Z" fill="#778273"/>
+  <path d="M190 235 L410 235 L416 588 L184 588 Z" fill="url(#sage)"/>
+  <path d="M244 235 C256 276, 344 276, 356 235 Z" fill="#F5F4F0"/>
+  <path d="M238 235 C254 286, 346 286, 362 235" fill="none" stroke="#626B5F" stroke-width="10"/>
+  <path d="M332 325 L386 325 L386 382 L359 394 L332 382 Z" fill="#7E897A" stroke="#5A6357" stroke-width="1.5"/>
+</svg>

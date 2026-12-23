@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#222325"/>
+      <stop offset="50%" stop-color="#383A3E"/>
+      <stop offset="100%" stop-color="#191A1C"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D7D5CE" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="645" rx="165" ry="20" fill="url(#shadow)"/>
+  <!-- Base -->
+  <rect x="155" y="575" width="290" height="52" rx="8" fill="#1C1D1F"/>
+  <!-- Rear column -->
+  <rect x="175" y="235" width="110" height="345" rx="6" fill="url(#steel)"/>
+  <!-- Top brew head -->
+  <rect x="175" y="220" width="255" height="58" rx="8" fill="#2A2B2E"/>
+  <!-- Walnut accent dial -->
+  <circle cx="230" cy="295" r="20" fill="#8C6239"/>
+  <!-- Glass carafe -->
+  <path d="M300 375 L415 375 L430 562 C430 572, 420 575, 410 575 L305 575 C295 575, 285 572, 285 562 Z" fill="url(#glass)" stroke="#C6C2B8" stroke-width="2"/>
+  <!-- Coffee inside carafe -->
+  <path d="M294 468 L421 468 L428 560 C428 570, 420 573, 410 573 L305 573 C295 573, 287 570, 287 560 Z" fill="#2A1A10" opacity="0.9"/>
+  <!-- Carafe handle -->
+  <path d="M416 392 L452 392 C464 392, 464 520, 452 520 L424 520" fill="none" stroke="#1E1F21" stroke-width="14" stroke-linecap="round"/>
+</svg>

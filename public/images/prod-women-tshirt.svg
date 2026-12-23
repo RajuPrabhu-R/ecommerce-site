@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="tee" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FAF9F5"/><stop offset="100%" stop-color="#EAE6DD"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Women Boxy Heavyweight Tee -->
+  <path d="M180 245 L98 365 L162 405 L205 328 Z" fill="#EFECE4" stroke="#DDD7CB" stroke-width="1.5"/>
+  <path d="M420 245 L502 365 L438 405 L395 328 Z" fill="#EFECE4" stroke="#DDD7CB" stroke-width="1.5"/>
+  <path d="M196 235 L404 235 L414 555 L186 555 Z" fill="url(#tee)" stroke="#DDD7CB" stroke-width="2"/>
+  <path d="M242 235 C255 278, 345 278, 358 235 Z" fill="#F5F4F0" stroke="#DDD7CB" stroke-width="2"/>
+  <path d="M236 235 C252 288, 348 288, 364 235" fill="none" stroke="#D5CFC2" stroke-width="10"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linen1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EFECE5"/>
+      <stop offset="100%" stop-color="#DFDAD0"/>
+    </linearGradient>
+    <linearGradient id="linen2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4CEC1"/>
+      <stop offset="100%" stop-color="#C2B9A8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="615" rx="190" ry="22" fill="url(#shadow)"/>
+  <!-- Folded linen stack -->
+  <rect x="130" y="505" width="340" height="88" rx="14" fill="url(#linen2)"/>
+  <rect x="145" y="425" width="310" height="84" rx="14" fill="url(#linen1)"/>
+  <rect x="160" y="345" width="280" height="84" rx="14" fill="#FAF8F4" stroke="#E5E0D5" stroke-width="2"/>
+  <!-- Twill ribbon wrap -->
+  <rect x="276" y="340" width="48" height="258" fill="#9E8B70" opacity="0.85"/>
+  <rect x="258" y="330" width="84" height="20" rx="4" fill="#8A765C"/>
+</svg>

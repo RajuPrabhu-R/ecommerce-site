@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F4F0"/><stop offset="100%" stop-color="#ECEAE4"/></linearGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4A5248"/><stop offset="100%" stop-color="#353B33"/></linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Men Camp Collar Linen Shirt -->
+  <path d="M175 245 L118 395 L182 415 L210 330 Z" fill="#3B4239"/>
+  <path d="M425 245 L482 395 L418 415 L390 330 Z" fill="#3B4239"/>
+  <path d="M192 235 L408 235 L416 595 L184 595 Z" fill="url(#linen)"/>
+  <!-- Camp/Cuban open lapel -->
+  <path d="M250 235 L300 322 L222 292 Z" fill="#555E53"/>
+  <path d="M350 235 L300 322 L378 292 Z" fill="#555E53"/>
+  <path d="M255 235 L300 318 L345 235 Z" fill="#F5F4F0"/>
+  <line x1="300" y1="322" x2="300" y2="595" stroke="#282D26" stroke-width="2"/>
+  <circle cx="300" cy="365" r="5" fill="#8E795E"/>
+  <circle cx="300" cy="425" r="5" fill="#8E795E"/>
+  <circle cx="300" cy="485" r="5" fill="#8E795E"/>
+  <circle cx="300" cy="545" r="5" fill="#8E795E"/>
+</svg>

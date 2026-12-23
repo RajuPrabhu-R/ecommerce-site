@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A5B36"/>
+      <stop offset="50%" stop-color="#834827"/>
+      <stop offset="100%" stop-color="#69361B"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7CF9D"/>
+      <stop offset="100%" stop-color="#B99450"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="645" rx="165" ry="22" fill="url(#shadow)"/>
+  <!-- Shoulder strap -->
+  <path d="M210 315 C210 155, 390 155, 390 315" fill="none" stroke="#7A4223" stroke-width="14" stroke-linecap="round"/>
+  <!-- Top handles -->
+  <path d="M235 320 C235 235, 365 235, 365 320" fill="none" stroke="#8E5130" stroke-width="16" stroke-linecap="round"/>
+  <!-- Bag body -->
+  <path d="M162 325 L438 325 L458 595 C460 618, 444 632, 420 632 L180 632 C156 632, 140 618, 142 595 Z" fill="url(#leather)"/>
+  <!-- Front flap seam -->
+  <path d="M160 325 L440 325 L436 425 C434 452, 300 468, 300 468 C300 468, 166 452, 164 425 Z" fill="#8C4E2C" stroke="#5E3017" stroke-width="1.5"/>
+  <!-- Subtle stitching -->
+  <path d="M172 336 L428 336 L424 420 C422 442, 300 456, 300 456 C300 456, 178 442, 176 420 Z" fill="none" stroke="#B67953" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Minimal clasp -->
+  <rect x="282" y="438" width="36" height="44" rx="6" fill="url(#brass)"/>
+  <circle cx="300" cy="458" r="5" fill="#69361B"/>
+</svg>
